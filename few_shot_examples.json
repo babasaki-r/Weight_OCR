@@ -1,0 +1,83 @@
+[
+  {
+    "description": "単品印字の例。生産番号3472、ケース番号39、条数3、総重4kg、風袋0kg、正味4kg",
+    "output": {
+      "type": "single",
+      "date": "平成37年01月11日",
+      "time": "14時19分",
+      "production_number": 3472,
+      "case_number": 39,
+      "lines": 3,
+      "gross_weight": 4,
+      "tare_weight": 0,
+      "net_weight": 4
+    }
+  },
+  {
+    "description": "トータル印字の例。1つのアイテム、生産番号3477、ケース番号37、トータル4kg",
+    "output": {
+      "type": "total",
+      "items": [
+        {
+          "date": "平成37年01月11日",
+          "time": "14時19分",
+          "production_number": 3477,
+          "case_number": 37,
+          "lines": 7,
+          "gross_weight": 5,
+          "tare_weight": 1,
+          "net_weight": 4
+        }
+      ],
+      "total_weight": 4
+    }
+  },
+  {
+    "description": "数字の7と9の認識誤り",
+    "output": {
+      "total_weight": 16,
+      "items": [
+        {
+          "year": 2025,
+          "month": 12,
+          "day": 11,
+          "hour": 14,
+          "minute": 13,
+          "production_number": 3472,
+          "case_number": 35,
+          "lines": 1,
+          "gross_weight": 6,
+          "tare_weight": 0,
+          "net_weight": 6
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "day": 11,
+          "hour": 14,
+          "minute": 14,
+          "production_number": 3472,
+          "case_number": 35,
+          "lines": 2,
+          "gross_weight": 5,
+          "tare_weight": 0,
+          "net_weight": 5
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "day": 11,
+          "hour": 14,
+          "minute": 14,
+          "production_number": 3472,
+          "case_number": 35,
+          "lines": 3,
+          "gross_weight": 5,
+          "tare_weight": 0,
+          "net_weight": 5
+        }
+      ],
+      "type": "total"
+    }
+  }
+]

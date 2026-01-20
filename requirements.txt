@@ -1,0 +1,16 @@
+# GUI
+tkinter-tooltip==2.1.0
+
+# Image processing
+Pillow==10.4.0
+opencv-python==4.12.0.88
+watchdog==5.0.3
+
+# HTTP client for LM Studio API
+requests==2.32.3
+
+# PLC communication (MELSEC)
+pymcprotocol==0.3.0
+
+# Data handling
+python-dateutil==2.9.0

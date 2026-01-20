@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Users\\\\Ryo Babasaki\\\\Documents\\\\PoC\\\\sample\")",
+      "Bash(dir \"C:\\\\Users\\\\Ryo Babasaki\\\\Documents\\\\PoC\\\\sample\\\\Num_Sample\")",
+      "Bash(curl:*)",
+      "Bash(python image_preprocessor.py:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(xxd:*)",
+      "Bash(pip install:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
